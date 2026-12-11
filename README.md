@@ -1,0 +1,4 @@
+# Miau Clicker
+
+Windows autoclicker.
+
